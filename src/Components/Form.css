@@ -1,0 +1,11 @@
+.Form-input{
+    width: 500px;
+    gap: 10px;
+   display: flex;
+   flex-direction: column;
+}
+
+.Form-input,.Form-input textarea{
+    width: 600px;
+    height: 200px;
+}
