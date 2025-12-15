@@ -23,7 +23,7 @@ function ColorChanger() {
 
       <p>Selected Color: {color}</p>
 
-      <button onClick={()=>setColor("aqua")}>Paint</button>
+      <button onClick={()=>setColor("red")}>Paint</button>
     </div>
   );
 }

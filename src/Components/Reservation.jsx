@@ -92,6 +92,7 @@ function Reservation() {
           setTicket({ ...ticket, name: e.target.value })
         }
       />
+
       <input
         type="text"
         placeholder="District"
@@ -100,6 +101,7 @@ function Reservation() {
           setTicket({ ...ticket, district: e.target.value })
         }
       />
+
       <input
         type="number"
         placeholder="Seats"
